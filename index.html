@@ -2680,7 +2680,7 @@ async function mergeListSetting(k,sv,loc){const kf=LIST_MERGE[k];if(!kf||!Array.
       else { cls='status-waiting'; badge=`<span class="fc-badge" style="background:var(--clay);">${stationLabel().toUpperCase()}</span>`; }
     } else if(me && allBills.length){
       // Table is occupied by other waiters' bills; this waiter sees only that it's in use - no names, no amounts.
-      cls='status-waiting'; sub='In use'; total='';
+      cls='status-waiting'; sub='In use · tap to add yours'; total='';
     }
     return `<button class="floor-card ${cls}" data-table-card="${scEsc(def.id)}">\n      <span class="fc-status-dot"></span>\n      ${badge}\n      <div class="fc-icon">${tableIconSVG()}</div>\n      <div class="fc-label">${scEsc(def.label)}</div>\n      <div class="fc-sub">${scEsc(sub)}</div>\n      <div class="fc-total">${total||'&nbsp;'}</div>\n    </button>`;
   }).join('');

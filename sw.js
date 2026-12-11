@@ -4,7 +4,7 @@
 // app's own files — sales/stock data lives in IndexedDB (see index.html)
 // and is untouched by this file.
 
-const CACHE_NAME = 'my-duka-pos-shell-v100-2026-12-11-211';
+const CACHE_NAME = 'my-duka-pos-shell-v101-2026-12-11-212';
 const SHELL_FILES = [
   './index.html',
   './manifest.json',
